@@ -289,3 +289,7 @@ Sponsors can't buy a place in our lists or change the order.
 ## Contributing
 
 Found a wrong price, a missing tool or a limitation that no longer applies? Open an issue with a link to the official page. If you make one of these tools, corrections are welcome too.
+
+## License
+
+You can copy, share and adapt this list, including for commercial work, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Alterniva" with a link to https://alterniva.com, and say if you made changes. Product names belong to their owners.
