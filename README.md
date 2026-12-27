@@ -157,7 +157,7 @@ Maintained by [Alterniva](https://alterniva.com), where you can compare every al
 |  | [Photopea](https://www.photopea.com/)<br>Free · Web | Opening and editing PSD files in the browser, on any computer. | The free version shows ads. Save before you close it: unsaved work is lost. |
 |  | [GIMP](https://www.gimp.org/)<br>Open source · Windows, Mac, Linux | Photo retouching and image editing on Windows, Mac or Linux. | RAW photos need darktable or RawTherapee as well. CMYK support is limited. |
 |  | [Krita](https://krita.org/en/)<br>Open source · Windows, Mac, Linux | Digital painting and illustration, with layers and PSD files. | A painting program, not a photo editor. |
-| **Picsart**<br>$15 a month (Pro)<br>[Compare all 3](https://alterniva.com/alternatives/picsart/) | [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed)<br>Free · Mobile, iPad | Retouching photos on your phone, with filters and RAW support. | Made for photos. Picsart also covers video editing and templates. |
+| **Picsart**<br>$15 a month (Pro)<br>[Compare all 3](https://alterniva.com/alternatives/picsart/) | [Snapseed for Android](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed)<br>[Snapseed for iPhone and iPad](https://apps.apple.com/us/app/snapseed/id439438619)<br>Free · Mobile, iPad | Retouching photos on your phone, with filters and RAW support. | Made for photos. Picsart also covers video editing and templates. |
 
 ## AI images
 
