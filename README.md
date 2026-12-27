@@ -1,8 +1,8 @@
 # Free alternatives to paid creative, writing and AI software
 
-What to use instead of 68 paid tools for video, design, audio, writing, PDFs and AI. You get up to four free options for each one, with the systems it runs on, what it is best for and its main limitation.
+What to use instead of 69 paid tools for video, design, audio, writing, PDFs and AI. You get up to four free options for each one, with the systems it runs on, what it is best for and its main limitation.
 
-The list covers 110 free tools, and 53 of the 68 paid tools have at least one open source alternative. Tools with the same free options share a row. Prices and limits were read on official pages between 18 and 27 December 2026.
+The list covers 112 free tools, and 54 of the 69 paid tools have at least one open source alternative. Tools with the same free options share a row. Prices and limits were read on official pages between 18 and 27 December 2026.
 
 Maintained by [Alterniva](https://alterniva.com), where you can compare every alternative side by side. Paying for Adobe? [Pick your apps and see what replaces them](https://alterniva.com/replace-adobe/).
 
@@ -102,9 +102,10 @@ Maintained by [Alterniva](https://alterniva.com), where you can compare every al
 | **Final Cut Pro**<br>$299.99 one-time<br>[Compare all 3](https://alterniva.com/alternatives/final-cut-pro/) | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)<br>Free · Windows, Mac, Linux, iPad | Professional editing, color and audio in one app. | Steep learning curve and needs capable hardware. |
 |  | [iMovie](https://apps.apple.com/us/app/imovie/id408981434)<br>Free · Mac, Mobile | Simple edits that you can later send to Final Cut Pro. | A basic editor for Mac, iPhone and iPad, not a professional one. |
 |  | [Palmier Pro](https://www.palmier.io/)<br>Free · Mac | Editing with an AI agent alongside a normal timeline. | Needs Apple Silicon and macOS 26 or later. |
-| **Premiere Pro**<br>$22.99 a month, 12-month commitment<br>[Compare all 3](https://alterniva.com/alternatives/premiere-pro/) | [Kdenlive](https://kdenlive.org/)<br>Open source · Windows, Mac, Linux | Multitrack editing with a fully open-source tool. | Not a full feature match for Premiere. |
+| **Premiere Pro**<br>$22.99 a month, 12-month commitment<br>[Compare all 4](https://alterniva.com/alternatives/premiere-pro/) | [Kdenlive](https://kdenlive.org/)<br>Open source · Windows, Mac, Linux | Multitrack editing with a fully open-source tool. | Not a full feature match for Premiere. |
 |  | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)<br>Free · Windows, Mac, Linux, iPad | Professional editing, color and audio in one app. | Steep learning curve and needs capable hardware. Some formats and advanced tools require Studio. |
 |  | [Shotcut](https://shotcut.org/)<br>Open source · Windows, Mac, Linux | Editors who want a free, open-source desktop editor on Windows, Mac or Linux. | Does not open Premiere Pro project files. |
+|  | [OpenShot](https://www.openshot.org/)<br>Open source · Windows, Mac, Linux | Beginners who want a simple, open-source video editor. | No native version for Macs with Apple silicon yet. It runs on them through Rosetta. |
 
 ## AI video
 
@@ -150,6 +151,8 @@ Maintained by [Alterniva](https://alterniva.com), where you can compare every al
 | **Illustrator**<br>$22.99 a month, 12-month commitment<br>[Compare all 4](https://alterniva.com/alternatives/illustrator/) | [Affinity](https://www.affinity.studio/)<br>Free · Windows, Mac, iPad | Logos and illustrations, with photo editing and page layout in the same app. | Needs a free Canva account. The AI tools need a paid Canva plan. |
 |  | [Inkscape](https://inkscape.org/)<br>Open source · Windows, Mac, Linux | Logos, icons and drawings, especially SVG files. | Exporting CMYK files for print needs an extension or another app such as Scribus. |
 |  | [Linearity Curve](https://www.linearity.io/curve/)<br>Free · Mac, Mobile | Vector design on a Mac, iPad or iPhone. | Apple devices only. Free has usage limits and basic export options. |
+| **InDesign**<br>$22.99 a month, 12-month commitment<br>[Compare all 2](https://alterniva.com/alternatives/indesign/) | [Affinity](https://www.affinity.studio/)<br>Free · Windows, Mac, iPad | Books, magazines and brochures, with photo editing and vector drawing in the same app. | Opens InDesign files but can't save back to that format. No support for right-to-left text such as Arabic. |
+|  | [Scribus](https://www.scribus.net/)<br>Open source · Windows, Mac, Linux | Open-source page layout for print, with support for right-to-left text such as Arabic. | Doesn't open INDD files. Save them as IDML first. |
 | **Lightroom**<br>$11.99 a month, 12-month commitment<br>[Compare all 5](https://alterniva.com/alternatives/lightroom/) | [darktable](https://www.darktable.org/)<br>Open source · Windows, Mac, Linux | Organizing a photo library and developing RAW files in one place. | Takes time to learn, and presets from other programs do not work in it. |
 |  | [RawTherapee](https://www.rawtherapee.com/)<br>Open source · Windows, Mac, Linux | Fine control when developing RAW files. | Takes time to learn. |
 |  | [RapidRAW](https://github.com/CyberTimon/RapidRAW)<br>Open source · Windows, Mac, Linux, Mobile | A photo library and RAW editor in one app. It can import Lightroom Classic catalogs. | 16GB of RAM and a dedicated graphics card are recommended. |
@@ -252,9 +255,10 @@ Maintained by [Alterniva](https://alterniva.com), where you can compare every al
 
 | You pay for | Free alternative | Best for | Main limitation |
 | --- | --- | --- | --- |
-| **Adobe Acrobat**<br>$19.99 a month, 12-month commitment (Acrobat Pro)<br>[Compare all 3](https://alterniva.com/alternatives/adobe-acrobat/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing text and images in a PDF, then signing or converting it. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
+| **Adobe Acrobat**<br>$19.99 a month, 12-month commitment (Acrobat Pro)<br>[Compare all 4](https://alterniva.com/alternatives/adobe-acrobat/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing text and images in a PDF, then signing or converting it. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
 |  | [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor)<br>Free · Windows | Editing, markup and OCR in one Windows program. | Works on Windows only. Creating fillable forms needs Editor Plus, from $79. |
 |  | [BentoPDF](https://www.bentopdf.com/)<br>Open source · Web | Editing PDF text in the browser without uploading the file. | Text in scanned pages can't be edited. |
+|  | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Merging, compressing and converting PDFs in the browser, or offline on Windows. | To change existing text, you convert the PDF to Word first. |
 | **Foxit PDF Editor**<br>$16.99 a month<br>[Compare all 3](https://alterniva.com/alternatives/foxit-pdf-editor/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing PDF text on Windows, macOS or Linux. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
 |  | [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor)<br>Free · Windows | Editing, markup and OCR in one Windows program. | Works on Windows only. Creating fillable forms needs Editor Plus, from $79. |
 |  | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Creating, converting and compressing PDFs on Windows, offline. | To change existing text, you convert the PDF to Word first. |
