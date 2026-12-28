@@ -2,7 +2,7 @@
 
 What to use instead of 69 paid tools for video, design, audio, writing, PDFs and AI. You get up to four free options for each one, with the systems it runs on, what it is best for and its main limitation.
 
-The list covers 112 free tools, and 54 of the 69 paid tools have at least one open source alternative. Tools with the same free options share a row. Prices and limits were read on official pages between 18 and 27 December 2026.
+The list covers 113 free tools, and 55 of the 69 paid tools have at least one open source alternative. Tools with the same free options share a row. Prices and limits were read on official pages between 18 and 28 December 2026.
 
 Maintained by [Alterniva](https://alterniva.com), where you can compare every alternative side by side. Paying for Adobe? [Pick your apps and see what replaces them](https://alterniva.com/replace-adobe/).
 
@@ -255,14 +255,15 @@ Maintained by [Alterniva](https://alterniva.com), where you can compare every al
 
 | You pay for | Free alternative | Best for | Main limitation |
 | --- | --- | --- | --- |
-| **Adobe Acrobat**<br>$19.99 a month, 12-month commitment (Acrobat Pro)<br>[Compare all 4](https://alterniva.com/alternatives/adobe-acrobat/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing text and images in a PDF, then signing or converting it. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
+| **Adobe Acrobat**<br>$19.99 a month, 12-month commitment (Acrobat Pro)<br>[Compare all 5](https://alterniva.com/alternatives/adobe-acrobat/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing text and images in a PDF, then signing or converting it. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
 |  | [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor)<br>Free · Windows | Editing, markup and OCR in one Windows program. | Works on Windows only. Creating fillable forms needs Editor Plus, from $79. |
 |  | [BentoPDF](https://www.bentopdf.com/)<br>Open source · Web | Editing PDF text in the browser without uploading the file. | Text in scanned pages can't be edited. |
-|  | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Merging, compressing and converting PDFs in the browser, or offline on Windows. | To change existing text, you convert the PDF to Word first. |
-| **Foxit PDF Editor**<br>$16.99 a month<br>[Compare all 3](https://alterniva.com/alternatives/foxit-pdf-editor/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing PDF text on Windows, macOS or Linux. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
+|  | [KillerPDF](https://killerpdf.net/)<br>Open source · Windows, Linux, Android | Editing PDF text offline, in an open source app for Windows and Linux. | No version for Mac or iPhone. |
+| **Foxit PDF Editor**<br>$16.99 a month<br>[Compare all 4](https://alterniva.com/alternatives/foxit-pdf-editor/) | [Stirling PDF](https://www.stirling.com/)<br>Free · Windows, Mac, Linux, Web | Editing PDF text on Windows, macOS or Linux. | In the desktop app, OCR and PDF to Word ask you to sign in first. |
 |  | [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor)<br>Free · Windows | Editing, markup and OCR in one Windows program. | Works on Windows only. Creating fillable forms needs Editor Plus, from $79. |
+|  | [KillerPDF](https://killerpdf.net/)<br>Open source · Windows, Linux, Android | Editing PDF text offline, in an open source app for Windows and Linux. | No version for Mac or iPhone. |
 |  | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Creating, converting and compressing PDFs on Windows, offline. | To change existing text, you convert the PDF to Word first. |
-| **iLovePDF**<br>$9 a month (Premium)<br>[Compare all 3](https://alterniva.com/alternatives/ilovepdf/)<br><br>**Sejda**<br>$7.50 a month (Web Monthly)<br>[Compare all 4](https://alterniva.com/alternatives/sejda/)<br><br>**Smallpdf**<br>$15 a month (Pro)<br>[Compare all 4](https://alterniva.com/alternatives/smallpdf/) | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Merging, compressing and converting PDFs in the browser. | To change existing text, you convert the PDF to Word first. |
+| **iLovePDF**<br>$9 a month (Premium)<br>[Compare all 3](https://alterniva.com/alternatives/ilovepdf/)<br><br>**Sejda**<br>$7.50 a month (Web Monthly)<br>[Compare all 5](https://alterniva.com/alternatives/sejda/)<br><br>**Smallpdf**<br>$15 a month (Pro)<br>[Compare all 4](https://alterniva.com/alternatives/smallpdf/) | [PDF24](https://tools.pdf24.org/en/)<br>Free · Web, Windows | Merging, compressing and converting PDFs in the browser. | To change existing text, you convert the PDF to Word first. |
 |  | [BentoPDF](https://www.bentopdf.com/)<br>Open source · Web | Everyday PDF tasks without uploading your files. | Runs in your browser, so very large files may take longer. |
 |  | [PDFsam Basic](https://pdfsam.org/pdfsam-basic/)<br>Open source · Windows, Mac, Linux | Merging and splitting PDFs by page ranges, offline. | Has 6 page tools only. It doesn't edit, convert or compress PDFs. |
 
